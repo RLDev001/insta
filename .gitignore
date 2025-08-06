@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# logs
+npm-debug.log*
+
+# dotenv environment variables
+.env
+
+# build directories
+dist/
+build/
+
+# OS files
+.DS_Store
